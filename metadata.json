@@ -1,0 +1,6 @@
+{
+  "name": "Blaze Leads Manager",
+  "description": "Premium SaaS CRM-style web application with role-based permissions, call tracking, Excel/database integration, real-time sync, and comprehensive leader/owner financial dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
